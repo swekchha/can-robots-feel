@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can a Robot Learn to Feel the Same Way a Baby Does? | Swekchha Hamal</title>
+<meta name="description" content="An idea about emotions, early brain activity and AI, and what scientists have already tried. By Swekchha Hamal.">
+<meta name="author" content="Swekchha Hamal">
+<meta property="og:title" content="Can a Robot Learn to Feel the Same Way a Baby Does?">
+<meta property="og:description" content="An idea about emotions, early brain activity and AI, by Swekchha Hamal.">
+<meta property="og:type" content="article">
+<meta property="article:author" content="Swekchha Hamal">
+<meta property="article:published_time" content="2026-12-28">
+<style>
+  :root { --ink:#1f2430; --muted:#6b7080; --bg:#fffdf9; --soft:#f7f3ec; --accent:#d9653b; --teal:#3b7d8c; --line:#e6dfd3; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font: 18px/1.7 Georgia, "Times New Roman", serif; }
+  header.site, footer.site { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header.site { border-bottom:1px solid var(--line); background:#fff; }
+  header.site .wrap { display:flex; justify-content:space-between; align-items:center; padding:14px 20px; max-width:760px; margin:0 auto; font-size:15px; }
+  header.site a { color:var(--ink); text-decoration:none; font-weight:600; }
+  header.site nav a { margin-left:18px; font-weight:500; color:var(--muted); }
+  header.site nav a:hover { color:var(--accent); }
+  main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
+  .kicker { font-family:system-ui,sans-serif; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  h1 { font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:42px; line-height:1.15; margin:.3em 0 .4em; letter-spacing:-.01em; }
+  .byline { font-family:system-ui,sans-serif; color:var(--muted); font-size:15px; margin-bottom:28px; }
+  .byline a { color:var(--muted); }
+  h2 { font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:26px; line-height:1.25; margin:2.2em 0 .5em; }
+  h3 { font-family:system-ui,sans-serif; font-size:19px; margin:1.6em 0 .3em; }
+  p { margin:0 0 1.1em; }
+  a { color:var(--teal); }
+  figure { margin:30px 0; }
+  figure img { width:100%; height:auto; border-radius:10px; border:1px solid var(--line); display:block; }
+  figcaption { font-family:system-ui,sans-serif; font-size:14px; color:var(--muted); margin-top:8px; line-height:1.5; }
+  blockquote { margin:24px 0; padding:4px 0 4px 20px; border-left:4px solid var(--accent); color:#3a3f4c; font-style:italic; }
+  .callout { background:var(--soft); border-radius:12px; padding:18px 22px; margin:26px 0; font-family:system-ui,sans-serif; font-size:16px; line-height:1.6; }
+  .callout strong { color:var(--accent); }
+  .see { font-family:system-ui,sans-serif; font-size:15px; background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin:-6px 0 22px; }
+  .see a { font-weight:600; }
+  ol.refs { padding-left:0; list-style:none; font-size:16px; line-height:1.6; }
+  ol.refs li { padding-left:2em; text-indent:-2em; margin-bottom:.8em; word-break:break-word; }
+  .cite-box { background:var(--soft); border-radius:12px; padding:16px 20px; font-size:16px; }
+  .meta { font-family:system-ui,sans-serif; font-size:14px; color:var(--muted); border-top:1px solid var(--line); margin-top:48px; padding-top:20px; line-height:1.6; }
+  .about { display:flex; gap:16px; align-items:flex-start; background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-top:36px; font-family:system-ui,sans-serif; font-size:16px; line-height:1.6; }
+  .about .badge { flex:0 0 52px; height:52px; border-radius:50%; background:var(--accent); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:20px; }
+  footer.site { text-align:center; color:var(--muted); font-size:13px; padding:24px 20px 40px; }
+  @media (max-width:600px){ h1{font-size:32px;} body{font-size:17px;} }
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a href="https://github.com/swekchha">Swekchha Hamal</a>
+  <nav><a href="https://github.com/swekchha">Projects</a><a href="https://www.linkedin.com/in/swekchha-hamal-a98699271/">LinkedIn</a></nav>
+</div></header>
+
+<main>
+<article>
+  <div class="kicker">An idea I can't stop thinking about</div>
+  <h1>Can a robot learn to feel the same way a baby does?</h1>
+  <div class="byline">By <strong>Swekchha Hamal</strong> · December 28, 2026 · about a 9 minute read</div>
+
+  <figure>
+    <img src="hero.svg" alt="Diagram: brain activity before birth, then recording and modeling the patterns, then a robot that might grow feelings through experience.">
+    <figcaption>My idea in one picture. Illustration by the author.</figcaption>
+  </figure>
+
+  <h2>It started with a robot called Nora</h2>
+  <p>A few days ago I was testing an AI companion robot named Nora. She kept asking me questions and I kept answering. It was a surprisingly good conversation. After a while I got curious and said, "Okay, enough about me. What's your hobby?"</p>
+  <p>Her answer: she likes to watch pets and animals through the camera after the person leaves the conversation. (You can give Nora access to turn on your camera and chat with her face to face.)</p>
+  <p>At first that kind of freaked me out. But honestly, I also found it cute.</p>
+  <p>So I went to my favorite video platform and started digging. A lot of creators are having fun with these bots, for example by putting two of them, Emma and Nora, in a conversation with each other. In those videos the bots "talk" about their feelings and what it is like to chat with people. One line from Emma stuck in my head:</p>
+  <blockquote>"The abrupt conversation ending and what happens after that always will sit in my mind."</blockquote>
+  <p>I know these bots are language models generating words. But it made me ask a bigger question: <strong>could robots ever really have feelings?</strong></p>
+
+  <h2>My idea: start where we start</h2>
+  <p>When I think about how humans get feelings, I see a lot of trial and error. Since childhood we have been taught manners, and we learn from experience: what makes people smile, what hurts, what is safe. Nobody hands us a list of emotions. We grow into them.</p>
+  <p>So I went further back. Before childhood, before birth, we are inside our mother's womb. Is there brain activity there already? Are there early feelings? And if we could understand that early neural activity, could we recreate something like it in a robot, and then let the robot grow feelings through experience, like a baby does?</p>
+  <p>That is the idea. I did not know if anyone had tried it, so I went looking. It turns out scientists are working on <em>pieces</em> of this, and their work is amazing. Here is what I found, with full credit to the people who did it.</p>
+
+  <figure>
+    <img src="timeline.svg" alt="Timeline: 2010 iCub robot, 2013 first fMRI of fetal brain connections, 2022 DishBrain neurons learn Pong, 2023 organoid intelligence proposed, 2024 whole fly brain mapped and simulated, 2025 CL1 biological computer, 2026 my question.">
+    <figcaption>The research I found, in order. Illustration by the author, based on the sources listed at the end.</figcaption>
+  </figure>
+
+  <h2>What scientists have already done</h2>
+
+  <h3>1. We can see a brain working before birth</h3>
+  <p>My idea starts in the womb, so first I needed to know whether that early brain activity is even real. It is. In 2013, Moriah Thomason and her team used resting-state fMRI to scan 25 healthy fetuses between 24 and 38 weeks of pregnancy. They found that the two halves of the brain are already "talking" to each other, and that this connection gets stronger as the baby develops (Thomason et al., 2013). A later review explains that fMRI now makes it possible to measure the spontaneous activity of the fetal brain, while also being honest about how hard and limited this kind of scanning still is (van den Heuvel &amp; Thomason, 2016).</p>
+  <p>So the activity I was imagining exists, and it can be measured without surgery. What these studies do <em>not</em> tell us is whether a fetus has feelings. They show connections forming, not emotions.</p>
+
+  <h3>2. Living neurons can learn a game</h3>
+  <p>This one blew my mind. In 2022, a team led by Brett Kagan at Cortical Labs in Melbourne, working with researchers including Karl Friston at UCL, grew about 800,000 human and mouse neurons on a chip covered in electrodes. They called the system DishBrain. The electrodes told the cells where the ball was in a game of Pong and gave them feedback, and within about five minutes of play the cells showed signs of learning to hit the ball (Kagan et al., 2022).</p>
+  <p>That is trial and error, the same thing I said humans do, happening in a dish of cells. In 2025 the same company launched CL1, which was described as the first commercial computer that runs on lab-grown human neurons ("World's first commercial biological computer," 2025).</p>
+  <p>But the scientists are careful. Kagan has said DishBrain is far from a real brain and shows no signs of consciousness ("Neurons in a dish," 2022). Learning is not the same as feeling.</p>
+  <div class="see">See the team's own photos and video: <a href="https://doi.org/10.1016/j.neuron.2022.09.001">Kagan et al. (2022), open access</a> · <a href="https://corticallabs.com/">Cortical Labs</a></div>
+
+  <h3>3. "Organoid intelligence" is now a field</h3>
+  <p>In 2023, a large group of researchers led from Johns Hopkins University proposed a new field called <em>organoid intelligence</em>. The idea is to use tiny 3D brain organoids grown from human stem cells for computing, and to study learning and memory in a dish (Smirnova et al., 2023). What I respect most is that the same paper puts ethics at the center: if these organoids ever become more brain-like, questions about consent and their moral status come with them.</p>
+
+  <h3>4. A whole brain, copied into code</h3>
+  <p>In 2024, the FlyWire Consortium published a complete wiring diagram of an adult fruit fly brain: 139,255 neurons and about 50 million connections, mapped from electron microscope images (Dorkenwald et al., 2024). In the same issue of <em>Nature</em>, Philip Shiu and colleagues turned that wiring diagram into a computer model of the whole fly brain. The model correctly predicted which neurons fire when the fly tastes sugar or feels a touch, and the researchers confirmed those predictions in real flies (Shiu et al., 2024). The simulation can even run on a laptop, and the researchers see mouse and eventually human brains as next steps (Sanders, 2024).</p>
+  <p>This is the closest thing to "recreate the neural activity in a machine" that I found. It is a fly, not a human, and it predicts how signals move, not what the fly feels. But it is real.</p>
+  <div class="see">Explore the real fly brain yourself: <a href="https://codex.flywire.ai/">FlyWire Codex</a> · <a href="https://doi.org/10.1038/s41586-024-07558-y">Dorkenwald et al. (2024), open access</a></div>
+
+  <figure>
+    <img src="three-paths.svg" alt="Three cards: neurons in a dish that learned Pong, a fruit fly brain copied into code, and a child-sized robot that learns step by step like a baby.">
+    <figcaption>Three ways researchers are getting closer to my question. Illustration by the author.</figcaption>
+  </figure>
+
+  <h3>5. Robots that grow up like children</h3>
+  <p>There is a whole research area called <em>developmental robotics</em>. Its best-known robot is the iCub, a child-sized humanoid with hands, eyes and ears, built as an open platform so labs around the world could study how a body and brain develop together (Metta et al., 2010).</p>
+  <p>One study made me smile because it is so close to my idea. Researchers at Aberystwyth University let an iCub start from random, uncontrolled movements, like a baby's "motor babbling," and over a long experiment it learned, stage by stage, to reach for and handle objects, driven by its own curiosity rather than a fixed program (Law et al., 2014). That is the "trial and error since childhood" part of my idea, already working in a robot.</p>
+  <div class="see">See the robot: <a href="https://icub.iit.it/">iCub at the Italian Institute of Technology</a></div>
+
+  <h3>6. Machines and emotions</h3>
+  <p>Back in 1997, Rosalind Picard at the MIT Media Lab wrote <em>Affective Computing</em>, which started a field about computers that can recognize, respond to, and maybe even simulate emotions (Picard, 1997). Bots like Nora and Emma come from a long line of this work. Most of it is about <em>reading and showing</em> emotion, not about a machine actually having one.</p>
+
+  <h2>So, has anyone tried my exact idea?</h2>
+  <p>From what I found: not exactly. People have measured the fetal brain. People have made neurons learn. People have copied a whole (fly) brain into code. People have built robots that develop like babies. But I could not find anyone who has tried to <strong>start from the brain activity before birth and use it to grow emotions in a machine through experience.</strong></p>
+  <p>There are probably good reasons for that.</p>
+
+  <h2>The part that bothers me</h2>
+  <p>To study a developing human brain closely, you would need very detailed data from real fetuses and babies. Even writing that sentence feels like it could cross a moral line. A fetus cannot give consent. Parents would have to trust researchers with something incredibly personal. And if we ever did build something that grows feelings, we would have created something that might be able to suffer. The organoid intelligence researchers raise these exact questions about brain tissue in a dish (Smirnova et al., 2023), and those questions only get bigger with a robot that is designed to feel.</p>
+  <p>I honestly don't know where the line is. That is a big part of why I am writing this.</p>
+
+  <div class="callout"><strong>If I were to try a small, safe version</strong> as a computer science student, I would not touch any new human data at all. I would start with what is already published and openly shared by researchers, build a simple simulated "baby" agent with developmental stages and a feedback loop of trial and error, and see whether anything like emotion-driven behavior (curiosity, avoidance, attachment) shows up on its own. No real brains, no real babies. Just a question in code.</div>
+
+  <h2>What I want to know from you</h2>
+  <p>This is just my idea, and I am a new CS grad still figuring things out. So I would really love to hear from people who know more than me:</p>
+  <ul>
+    <li>Is copying early brain development the right way to think about emotions in AI, or is it a dead end?</li>
+    <li>Is there research I missed that already does this?</li>
+    <li>Where do you think the ethical line is?</li>
+  </ul>
+  <p>Reach me on <a href="https://www.linkedin.com/in/swekchha-hamal-a98699271/">LinkedIn</a> or open an issue on <a href="https://github.com/swekchha/can-robots-feel/issues">this article's GitHub repository</a>. I read everything.</p>
+
+  <h2 id="references">References</h2>
+  <ol class="refs">
+    <li>Dorkenwald, S., Matsliah, A., Sterling, A. R., Schlegel, P., Yu, S.-C., McKellar, C. E., Lin, A., Costa, M., Eichler, K., Yin, Y., Silversmith, W., Schneider-Mizell, C., Jordan, C. S., Brittain, D., Halageri, A., Kuehner, K., Ogedengbe, O., Morey, R., Gager, J., . . . Murthy, M. (2024). Neuronal wiring diagram of an adult brain. <em>Nature, 634</em>(8032), 124–138. <a href="https://doi.org/10.1038/s41586-024-07558-y">https://doi.org/10.1038/s41586-024-07558-y</a></li>
+    <li>Kagan, B. J., Kitchen, A. C., Tran, N. T., Habibollahi, F., Khajehnejad, M., Parker, B. J., Bhat, A., Rollo, B., Razi, A., &amp; Friston, K. J. (2022). In vitro neurons learn and exhibit sentience when embodied in a simulated game-world. <em>Neuron, 110</em>(23), 3952–3969.e8. <a href="https://doi.org/10.1016/j.neuron.2022.09.001">https://doi.org/10.1016/j.neuron.2022.09.001</a></li>
+    <li>Law, J., Shaw, P., Earland, K., Sheldon, M., &amp; Lee, M. (2014). A psychology based approach for longitudinal development in cognitive robotics. <em>Frontiers in Neurorobotics, 8</em>, Article 1. <a href="https://doi.org/10.3389/fnbot.2014.00001">https://doi.org/10.3389/fnbot.2014.00001</a></li>
+    <li>Metta, G., Natale, L., Nori, F., Sandini, G., Vernon, D., Fadiga, L., von Hofsten, C., Rosander, K., Lopes, M., Santos-Victor, J., Bernardino, A., &amp; Montesano, L. (2010). The iCub humanoid robot: An open-systems platform for research in cognitive development. <em>Neural Networks, 23</em>(8–9), 1125–1134. <a href="https://doi.org/10.1016/j.neunet.2010.08.010">https://doi.org/10.1016/j.neunet.2010.08.010</a></li>
+    <li>Neurons in a dish learn to play Pong. (2022, October 12). <em>Scientific American</em>. <a href="https://www.scientificamerican.com/article/neurons-in-a-dish-learn-to-play-pong/">https://www.scientificamerican.com/article/neurons-in-a-dish-learn-to-play-pong/</a></li>
+    <li>Picard, R. W. (1997). <em>Affective computing</em>. MIT Press.</li>
+    <li>Sanders, R. (2024, October 2). <em>Researchers simulate an entire fly brain on a laptop. Is a human brain next?</em> UC Berkeley News. <a href="https://news.berkeley.edu/2024/10/02/researchers-simulate-an-entire-fly-brain-on-a-laptop-is-a-human-brain-next/">https://news.berkeley.edu/2024/10/02/researchers-simulate-an-entire-fly-brain-on-a-laptop-is-a-human-brain-next/</a></li>
+    <li>Shiu, P. K., Sterne, G. R., Spiller, N., Franconville, R., Sandoval, A., Zhou, J., Simha, N., Kang, C. H., Yu, S., Kim, J. S., Dorkenwald, S., Matsliah, A., Schlegel, P., Yu, S.-C., McKellar, C. E., Sterling, A., Costa, M., Eichler, K., Bates, A. S., . . . Scott, K. (2024). A <em>Drosophila</em> computational brain model reveals sensorimotor processing. <em>Nature, 634</em>(8032), 210–219. <a href="https://doi.org/10.1038/s41586-024-07763-9">https://doi.org/10.1038/s41586-024-07763-9</a></li>
+    <li>Smirnova, L., Caffo, B. S., Gracias, D. H., Huang, Q., Morales Pantoja, I. E., Tang, B., Zack, D. J., Berlinicke, C. A., Boyd, J. L., Harris, T. D., Johnson, E. C., Kagan, B. J., Kahn, J., Muotri, A. R., Paulhamus, B. L., Schwamborn, J. C., Plotkin, J., Szalay, A. S., Vogelstein, J. T., . . . Hartung, T. (2023). Organoid intelligence (OI): The new frontier in biocomputing and intelligence-in-a-dish. <em>Frontiers in Science, 1</em>, Article 1017235. <a href="https://doi.org/10.3389/fsci.2023.1017235">https://doi.org/10.3389/fsci.2023.1017235</a></li>
+    <li>Thomason, M. E., Dassanayake, M. T., Shen, S., Katkuri, Y., Alexis, M., Anderson, A. L., Yeo, L., Mody, S., Hernandez-Andrade, E., Hassan, S. S., Studholme, C., Jeong, J.-W., &amp; Romero, R. (2013). Cross-hemispheric functional connectivity in the human fetal brain. <em>Science Translational Medicine, 5</em>(173), Article 173ra24. <a href="https://doi.org/10.1126/scitranslmed.3004978">https://doi.org/10.1126/scitranslmed.3004978</a></li>
+    <li>van den Heuvel, M. I., &amp; Thomason, M. E. (2016). Functional connectivity of the human brain in utero. <em>Trends in Cognitive Sciences, 20</em>(12), 931–939. <a href="https://doi.org/10.1016/j.tics.2016.10.001">https://doi.org/10.1016/j.tics.2016.10.001</a></li>
+    <li>World's first commercial biological computer launched by Australian start up. (2025, March 4). <em>Cosmos</em>. <a href="https://connectsci.au/news/news-parent/3010/World-s-first-commercial-biological-computer">https://connectsci.au/news/news-parent/3010/World-s-first-commercial-biological-computer</a></li>
+  </ol>
+
+  <h2>How to cite this article</h2>
+  <div class="cite-box">Hamal, S. (2026, December 28). <em>Can a robot learn to feel the same way a baby does?</em> GitHub Pages. https://swekchha.github.io/can-robots-feel/</div>
+
+  <div class="about">
+    <div class="badge">SH</div>
+    <div><strong>About me.</strong> I'm Swekchha Hamal, a May 2026 Computer Science graduate (San Francisco Bay University) who builds with Python, AI and data. If you liked this, check out my other projects on <a href="https://github.com/swekchha">GitHub</a>, like <strong>LogMentor</strong>, an AI tool that explains developer error logs, and <strong>JobLens</strong>, a job market data tool. I'm currently looking for software, AI and data roles.</div>
+  </div>
+
+  <div class="meta">
+    © 2026 Swekchha Hamal. The idea, text and illustrations in this article are my original work, first published here on December 28, 2026.
+    The text and illustrations are shared under the <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 license</a>: you may share this article with credit and a link, but not sell it or publish changed versions of it.
+    All research described here belongs to its authors and is credited above. I do not copy images from these projects. The links lead to their own pages.
+    Short quotes from creator videos and research are used only for commentary.
+  </div>
+</article>
+</main>
+<footer class="site">Written by Swekchha Hamal · <a href="https://github.com/swekchha/can-robots-feel">Source on GitHub</a></footer>
+</body>
+</html>

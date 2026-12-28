@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="180pt" viewBox="0 0 864 180" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-28T12:38:25.387626</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 180 
+L 864 180 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 36 82.8 
+L 828 82.8 
+" clip-path="url(#p8a19ababb6)" style="fill: none; stroke: #c9c1b4; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 75.6 92.16 
+C 78.082301 92.16 80.463268 91.173771 82.218519 89.418519 
+C 83.973771 87.663268 84.96 85.282301 84.96 82.8 
+C 84.96 80.317699 83.973771 77.936732 82.218519 76.181481 
+C 80.463268 74.426229 78.082301 73.44 75.6 73.44 
+C 73.117699 73.44 70.736732 74.426229 68.981481 76.181481 
+C 67.226229 77.936732 66.24 80.317699 66.24 82.8 
+C 66.24 85.282301 67.226229 87.663268 68.981481 89.418519 
+C 70.736732 91.173771 73.117699 92.16 75.6 92.16 
+z
+" clip-path="url(#p8a19ababb6)" style="fill: #3b7d8c; stroke: #3b7d8c; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #3b7d8c" x="75.6" y="50.4" transform="rotate(-0 75.6 50.4)">2010</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(43.642266 127.97165)">iCub: a robot</text>
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(36.920625 144.69167)">built to grow up</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 194.4 92.16 
+C 196.882301 92.16 199.263268 91.173771 201.018519 89.418519 
+C 202.773771 87.663268 203.76 85.282301 203.76 82.8 
+C 203.76 80.317699 202.773771 77.936732 201.018519 76.181481 
+C 199.263268 74.426229 196.882301 73.44 194.4 73.44 
+C 191.917699 73.44 189.536732 74.426229 187.781481 76.181481 
+C 186.026229 77.936732 185.04 80.317699 185.04 82.8 
+C 185.04 85.282301 186.026229 87.663268 187.781481 89.418519 
+C 189.536732 91.173771 191.917699 92.16 194.4 92.16 
+z
+" clip-path="url(#p8a19ababb6)" style="fill: #3b7d8c; stroke: #3b7d8c; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 15px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #3b7d8c" x="194.4" y="50.4" transform="rotate(-0 194.4 50.4)">2013</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(164.045156 128.030713)">First fMRI of</text>
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(156.823945 145.812217)">fetal brain links</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 313.2 92.16 
+C 315.682301 92.16 318.063268 91.173771 319.818519 89.418519 
+C 321.573771 87.663268 322.56 85.282301 322.56 82.8 
+C 322.56 80.317699 321.573771 77.936732 319.818519 76.181481 
+C 318.063268 74.426229 315.682301 73.44 313.2 73.44 
+C 310.717699 73.44 308.336732 74.426229 306.581481 76.181481 
+C 304.826229 77.936732 303.84 80.317699 303.84 82.8 
+C 303.84 85.282301 304.826229 87.663268 306.581481 89.418519 
+C 308.336732 91.173771 310.717699 92.16 313.2 92.16 
+z
+" clip-path="url(#p8a19ababb6)" style="fill: #3b7d8c; stroke: #3b7d8c; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 15px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #3b7d8c" x="313.2" y="50.4" transform="rotate(-0 313.2 50.4)">2022</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(266.365898 127.97165)">DishBrain: neurons</text>
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(286.436484 144.566162)">learn Pong</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 432 92.16 
+C 434.482301 92.16 436.863268 91.173771 438.618519 89.418519 
+C 440.373771 87.663268 441.36 85.282301 441.36 82.8 
+C 441.36 80.317699 440.373771 77.936732 438.618519 76.181481 
+C 436.863268 74.426229 434.482301 73.44 432 73.44 
+C 429.517699 73.44 427.136732 74.426229 425.381481 76.181481 
+C 423.626229 77.936732 422.64 80.317699 422.64 82.8 
+C 422.64 85.282301 423.626229 87.663268 425.381481 89.418519 
+C 427.136732 91.173771 429.517699 92.16 432 92.16 
+z
+" clip-path="url(#p8a19ababb6)" style="fill: #3b7d8c; stroke: #3b7d8c; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 15px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #3b7d8c" x="432" y="50.4" transform="rotate(-0 432 50.4)">2023</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(376.287656 126.905244)">'Organoid intelligence'</text>
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(396.099844 144.807334)">field proposed</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 550.8 92.16 
+C 553.282301 92.16 555.663268 91.173771 557.418519 89.418519 
+C 559.173771 87.663268 560.16 85.282301 560.16 82.8 
+C 560.16 80.317699 559.173771 77.936732 557.418519 76.181481 
+C 555.663268 74.426229 553.282301 73.44 550.8 73.44 
+C 548.317699 73.44 545.936732 74.426229 544.181481 76.181481 
+C 542.426229 77.936732 541.44 80.317699 541.44 82.8 
+C 541.44 85.282301 542.426229 87.663268 544.181481 89.418519 
+C 545.936732 91.173771 548.317699 92.16 550.8 92.16 
+z
+" clip-path="url(#p8a19ababb6)" style="fill: #3b7d8c; stroke: #3b7d8c; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 15px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #3b7d8c" x="550.8" y="50.4" transform="rotate(-0 550.8 50.4)">2024</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(513.386367 127.0004)">Whole fly brain</text>
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(500.306484 144.753193)">mapped &amp; simulated</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 669.6 92.16 
+C 672.082301 92.16 674.463268 91.173771 676.218519 89.418519 
+C 677.973771 87.663268 678.96 85.282301 678.96 82.8 
+C 678.96 80.317699 677.973771 77.936732 676.218519 76.181481 
+C 674.463268 74.426229 672.082301 73.44 669.6 73.44 
+C 667.117699 73.44 664.736732 74.426229 662.981481 76.181481 
+C 661.226229 77.936732 660.24 80.317699 660.24 82.8 
+C 660.24 85.282301 661.226229 87.663268 662.981481 89.418519 
+C 664.736732 91.173771 667.117699 92.16 669.6 92.16 
+z
+" clip-path="url(#p8a19ababb6)" style="fill: #3b7d8c; stroke: #3b7d8c; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 15px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #3b7d8c" x="669.6" y="50.4" transform="rotate(-0 669.6 50.4)">2025</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(617.969531 128.025791)">CL1: first commercial</text>
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #6b7080" transform="translate(620.53875 144.69167)">biological computer</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 788.4 92.16 
+C 790.882301 92.16 793.263268 91.173771 795.018519 89.418519 
+C 796.773771 87.663268 797.76 85.282301 797.76 82.8 
+C 797.76 80.317699 796.773771 77.936732 795.018519 76.181481 
+C 793.263268 74.426229 790.882301 73.44 788.4 73.44 
+C 785.917699 73.44 783.536732 74.426229 781.781481 76.181481 
+C 780.026229 77.936732 779.04 80.317699 779.04 82.8 
+C 779.04 85.282301 780.026229 87.663268 781.781481 89.418519 
+C 783.536732 91.173771 785.917699 92.16 788.4 92.16 
+z
+" clip-path="url(#p8a19ababb6)" style="fill: #d9653b; stroke: #d9653b; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 15px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #d9653b" x="788.4" y="50.4" transform="rotate(-0 788.4 50.4)">2026</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #1f2430" transform="translate(754.818047 127.031572)">My question:</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #1f2430" transform="translate(733.477617 145.822061)">start from the womb?</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8a19ababb6">
+   <rect x="0" y="0" width="864" height="180"/>
+  </clipPath>
+ </defs>
+</svg>
